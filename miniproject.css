@@ -1,0 +1,106 @@
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .header {
+        background-color: #fde68a;
+        color: #3f2a1d;
+        text-align: center;
+        margin: 0;
+        padding: 23px;
+
+    }
+
+    h1 {
+        color: #78350f;
+    }
+
+    .menu {
+        background-color: #fed7aa;
+        color: #000;
+        text-align: center;
+        padding: 13px;
+    }
+
+    a:hover {
+        background-color: #c2410c;
+        color: #fff;
+        border-radius: 5px;
+    }
+
+    a {
+        color: #7c2d12;
+        text-decoration: none;
+        padding: 7px;
+    }
+
+    .banner {}
+
+    .banner img {
+        width: 100%;
+        height: 420px;
+        object-fit: cover;
+        display: block;
+    }
+
+
+    h3 {
+        font-weight: 100px;
+    }
+
+    .caption {
+        background-color: #f4fafe;
+        color: #3f2a1d;
+        border-radius: 15px;
+        padding: 15px;
+        position: absolute;
+        bottom: 200px;
+        left: 700px;
+        margin-left: 280px;
+        margin-right: 40px;
+        font-weight: bold;
+    }
+
+
+    h2 {
+        color: #92400e;
+    }
+
+
+    .main {
+        text-align: center;
+        background-color: #fff7ed;
+        margin-top: -20px;
+        margin-bottom: -10px;
+        height: 560px;
+        padding-top: 15px;
+
+
+    }
+
+
+    .doctor-card {
+        color: #78350f;
+        background-color: #fff;
+        border-radius: 15px;
+        margin: 0px 580px 0px 580px;
+        padding-top: px;
+        padding-bottom: 1px;
+        display: inline-block;
+    }
+
+
+    .commitment-section {}
+
+    .end {
+        background-color: #78350f;
+        color: #fff;
+        text-align: center;
+        height: 86px;
+
+    }
+
+    .doctor-card :hover {
+        background-color: #fffbeb;
+    }

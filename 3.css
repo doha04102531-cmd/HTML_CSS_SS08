@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: #fde68a;
+    color: #78350f;
+    height: 161px;
+    text-align: center;
+    padding-top: 55px;
+}
+
+.menu {
+    background-color: #fed7aa;
+
+    text-align: center;
+    height: 44px;
+    padding-top: 10px;
+
+}
+
+a {
+    text-decoration: none;
+    color: #7c3f41;
+    padding: 7px;
+}
+
+.main {
+    background-color: #fff7ed;
+    height: 440px;
+    text-align: center;
+}
+
+.title {
+    text-align: center;
+    color: #92400e;
+    padding-top: 50px;
+}
+
+.tag-doctor {
+    background-color: #ffffff;
+    border-radius: 10px;
+    text-align: center;
+    width: 260px;
+    height: 265px;
+    text-align: center;
+    padding-top: 180px;
+    display: inline-block;
+    text-align: center;
+
+
+}
+
+.footer {
+    background-color: #72320e;
+    height: 88px;
+    text-align: center;
+    color: white;
+    padding-top: 10px;
+
+}
